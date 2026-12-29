@@ -146,7 +146,7 @@ const Articles = () =>{
                         }}
                     >
                         {/* Any content here will be centered in the component */}
-                    <a href = ""  className={styles.bLink} ><button className={styles.btnTitle}>Charity</button></a>
+                    <a href = ""  className={styles.bLink} ><button className={styles.btnTitle}>Community Support</button></a>
                     </div>
                     </div>
                     <div className={styles.causeDiv}>

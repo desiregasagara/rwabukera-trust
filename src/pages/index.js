@@ -31,7 +31,7 @@ const IndexPage = () =>
         <meta name="msapplication-TileColor" content="#da532c"></meta>
         <meta name="theme-color" content="#000"></meta>
         <meta name="viewport" content="width=device-width, initial-scale=1"></meta>
-        <title>Rwabukera Trust | Supporting education through charity   </title>
+        <title>Rwabukera Trust | Educational trust supporting scholarships and communities</title>
       </head>
       <Banner/>
       <NavBar/>

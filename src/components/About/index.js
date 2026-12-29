@@ -76,7 +76,7 @@ const About = () =>{
             <div className={styles.projectBox}>
                 <p className={styles.number}>100%</p>
                 <div className={styles.projectText}>
-                    <p className={styles.factHeader}>of your donations</p>
+                    <p className={styles.factHeader}>of your contributions</p>
                     <p className={styles.factSub}>offer direct relief.</p>
                 </div>
 

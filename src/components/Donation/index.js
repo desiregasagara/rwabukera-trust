@@ -7,7 +7,7 @@ import CheckoutDonation from "../CheckoutDonation/checkout";
 
 const Donation = () =>{
     return(
-        <div id="Donation" className={styles.DonationDiv}>
+        <div id="contributions" className={styles.DonationDiv}>
                 <div className={styles.about}>
                 <StaticImage
                     imgStyle={{height:"100%" ,width:"auto",bottom:"0",left:"auto"}}

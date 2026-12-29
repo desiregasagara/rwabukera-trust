@@ -13,7 +13,7 @@ const Footer =  () => {
 
                 <div className={styles.contactBox2}>
                 <h3 style={{color:'rgba(58, 23, 0, 0.75);', fontSize:'1.2rem'}}>Want to find out more?</h3>
-                <a href = "mailto: rwabukeratrust@gmail.com">
+                <a href = "mailto:rwabukeratrust@gmail.com">
                     <StaticImage src="../../images/mail.png"></StaticImage>
                 </a>
 
@@ -37,6 +37,10 @@ const Footer =  () => {
 
                     </div>
 
+                </div>
+                <div className={styles.policy}>
+                    <p className={styles.policyText}>The Rwabukera Trust is a registered educational trust. Contact us: <a href="mailto:rwabukeratrust@gmail.com" className={styles.policyLink}>rwabukeratrust@gmail.com</a></p>
+                    <p className={styles.policyText}><strong>Refund policy:</strong> Voluntary contributions are non-refundable unless made in error and reported to us by email within 14 days.</p>
                 </div>
                 <hr className={styles.line}></hr>
                 <div className={styles.container}>

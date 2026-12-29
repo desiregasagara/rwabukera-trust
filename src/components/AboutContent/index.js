@@ -11,7 +11,7 @@ const AboutContent = () =>{
 
         <div id="aboutcontent" className={styles.aboutcontentDiv}>
             <h2 className={styles.ubuntu}>About Us</h2>
-            <p>The Rwabukera Trust was esablished by the Rwabukera Family in 2009.The family are of Rwandan origin with global connections. The trustees hold, manage and invest the assets of members, where funds are available, to assist members of the Rwabukera family and others financially.</p>
+            <p>The Rwabukera Trust is a registered educational trust, established by the Rwabukera Family in 2009. The family are of Rwandan origin with global connections. The trustees manage voluntary contributions from family members and supporters to provide educational scholarships and financial support.</p>
             <p>The Rwabukera Trust has been established to provide funding which furthers the aims of the Rwabukera Trust: </p>
             <ul className={styles.list}> 
                 

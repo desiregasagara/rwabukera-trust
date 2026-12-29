@@ -10,7 +10,7 @@ const SuccessContent = () =>{
 
 
         <div id="successcontent" className={styles.successcontentDiv}>
-            <h2 className={styles.ubuntu}>Thank you for your support! You've positivily impacted someone today!</h2>
+            <h2 className={styles.ubuntu}>Thank you for your support! You've positively impacted someone today!</h2>
         </div>
         
 
